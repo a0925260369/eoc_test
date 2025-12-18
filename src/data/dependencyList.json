@@ -1,0 +1,1 @@
+{"dependency":[{"name":"core-js","version":"^3.6.5"},{"name":"jsbarcode","version":"^3.11.5"},{"name":"pdfjs-dist","version":"^2.3.200"},{"name":"qrcodejs2","version":"0.0.2"},{"name":"tiff.js","version":"^1.0.0"},{"name":"vue","version":"^2.6.11"},{"name":"xml2js","version":"^0.4.23"}]}
